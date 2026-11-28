@@ -1,32 +1,32 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "27/11/2026 21:43",
+  "generado": "28/11/2026 18:55",
   "estadisticas": {
     "global": {
-      "jugadas": 174,
-      "aciertos": 142,
-      "pct": 81.6
+      "jugadas": 194,
+      "aciertos": 158,
+      "pct": 81.4
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 121,
-        "aciertos": 95,
-        "pct": 78.5
+        "jugadas": 137,
+        "aciertos": 110,
+        "pct": 80.3
       },
       "Baja": {
-        "jugadas": 22,
+        "jugadas": 24,
         "aciertos": 20,
-        "pct": 90.9
+        "pct": 83.3
       },
       "Doble oportunidad": {
-        "jugadas": 23,
-        "aciertos": 21,
-        "pct": 91.3
+        "jugadas": 24,
+        "aciertos": 22,
+        "pct": 91.7
       },
       "Fijo": {
-        "jugadas": 8,
+        "jugadas": 9,
         "aciertos": 6,
-        "pct": 75.0
+        "pct": 66.7
       }
     },
     "por_liga": [
@@ -38,33 +38,33 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 31,
-        "aciertos": 27,
-        "pct": 87.1
+        "jugadas": 34,
+        "aciertos": 30,
+        "pct": 88.2
       },
       {
         "liga": "Serie A",
-        "jugadas": 38,
-        "aciertos": 32,
-        "pct": 84.2
+        "jugadas": 41,
+        "aciertos": 35,
+        "pct": 85.4
       },
       {
         "liga": "Ligue 1",
-        "jugadas": 28,
-        "aciertos": 23,
-        "pct": 82.1
+        "jugadas": 33,
+        "aciertos": 27,
+        "pct": 81.8
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 18,
-        "aciertos": 14,
-        "pct": 77.8
+        "jugadas": 22,
+        "aciertos": 17,
+        "pct": 77.3
       },
       {
         "liga": "Bundesliga",
-        "jugadas": 28,
-        "aciertos": 18,
-        "pct": 64.3
+        "jugadas": 33,
+        "aciertos": 21,
+        "pct": 63.6
       }
     ],
     "desde": "28/10/2026"
@@ -74,28 +74,6 @@ window.TYPHI_DATA = {
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "FC Arouca vs Rio Ave FC",
-        "tipo": "Fijo",
-        "jugada": "Gana FC Arouca",
-        "probabilidad": 85.6,
-        "xg_local": 3.3,
-        "xg_visita": -0.4,
-        "kickoff": "2026-11-28T15:30:00Z"
-      },
-      {
-        "rol": "Los 2 Más Fijos · #2",
-        "liga": "La Liga",
-        "partido": "Real Betis Balompié vs Rayo Vallecano de Madrid",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata Real Betis Balompié",
-        "probabilidad": 81.6,
-        "xg_local": 4.0,
-        "xg_visita": 0.6,
-        "kickoff": "2026-11-28T13:00:00Z"
-      },
-      {
-        "rol": "Trío de Oro · Pata 3",
         "liga": "La Liga",
         "partido": "Elche CF vs Club Atlético de Madrid",
         "tipo": "Doble oportunidad",
@@ -104,106 +82,128 @@ window.TYPHI_DATA = {
         "xg_local": 0.0,
         "xg_visita": 3.3,
         "kickoff": "2026-11-28T17:30:00Z"
+      },
+      {
+        "rol": "Los 2 Más Fijos · #2",
+        "liga": "La Liga",
+        "partido": "Real Madrid CF vs Deportivo Alavés",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata Real Madrid CF",
+        "probabilidad": 79.6,
+        "xg_local": 4.1,
+        "xg_visita": 1.2,
+        "kickoff": "2026-11-28T20:00:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "La Liga",
+        "partido": "Real Betis Balompié vs Rayo Vallecano de Madrid",
+        "tipo": "Alta",
+        "jugada": "Más de 2 (+2.5)",
+        "probabilidad": 87.5,
+        "xg_local": 4.0,
+        "xg_visita": 1.6,
+        "kickoff": "2026-11-28T13:00:00Z"
       }
     ],
-    "prob_dos_fijos": 69.8,
-    "prob_trio": 56.7
+    "prob_dos_fijos": 64.6,
+    "prob_trio": 56.6
   },
   "auditoria": [
     {
-      "fecha": "27/11/2026",
-      "liga": "Premier League",
-      "partido": "Nottingham Forest FC vs Chelsea FC",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "3–2",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "27/11/2026",
-      "liga": "Bundesliga",
-      "partido": "SV Werder Bremen vs Borussia Mönchengladbach",
-      "jugada": "Gana SV Werder Bremen",
-      "marcador": "3–3",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "27/11/2026",
-      "liga": "Primeira Liga",
-      "partido": "CS Marítimo vs CD Nacional",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "27/11/2026",
-      "liga": "Ligue 1",
-      "partido": "Stade Brestois 29 vs Paris FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "27/11/2026",
+      "fecha": "28/11/2026",
       "liga": "Serie A",
-      "partido": "Venezia FC vs Bologna FC 1909",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "27/11/2026",
-      "liga": "La Liga",
-      "partido": "Levante UD vs Real Racing Club de Santander",
+      "partido": "FC Internazionale Milano vs Genoa CFC",
       "jugada": "Más de 2 (+2.5)",
-      "marcador": "1–3",
+      "marcador": "4–0",
       "resultado": "WIN"
     },
     {
-      "fecha": "23/11/2026",
-      "liga": "Serie A",
-      "partido": "AC Monza vs ACF Fiorentina",
+      "fecha": "28/11/2026",
+      "liga": "Premier League",
+      "partido": "Leeds United FC vs Coventry City FC",
       "jugada": "Uno o más (+0.5)",
       "marcador": "3–0",
       "resultado": "WIN"
     },
     {
-      "fecha": "23/11/2026",
-      "liga": "Premier League",
-      "partido": "Brentford FC vs Everton FC",
+      "fecha": "28/11/2026",
+      "liga": "Bundesliga",
+      "partido": "1. FC Köln vs SV 07 Elversberg",
       "jugada": "Uno o más (+0.5)",
-      "marcador": "4–0",
+      "marcador": "5–0",
       "resultado": "WIN"
     },
     {
-      "fecha": "23/11/2026",
-      "liga": "La Liga",
-      "partido": "Levante UD vs Elche CF",
-      "jugada": "Menos de 5 (-4.5)",
+      "fecha": "28/11/2026",
+      "liga": "Bundesliga",
+      "partido": "1. FSV Mainz 05 vs 1. FC Union Berlin",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Bundesliga",
+      "partido": "VfB Stuttgart vs Eintracht Frankfurt",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Bundesliga",
+      "partido": "Hamburger SV vs FC Bayern München",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "0–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Bundesliga",
+      "partido": "SC Paderborn 07 vs FC Schalke 04",
+      "jugada": "Menos de 4 (-3.5)",
+      "marcador": "8–1",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "Moreirense FC vs CD Santa Clara",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "0–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "Académico de Viseu FC vs FC Alverca",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "28/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "Vitória SC vs CF Estrela da Amadora",
+      "jugada": "Uno o más (+0.5)",
       "marcador": "1–1",
       "resultado": "WIN"
     },
     {
-      "fecha": "22/11/2026",
-      "liga": "Ligue 1",
-      "partido": "Olympique de Marseille vs Le Mans FC",
-      "jugada": "Gana o empata Olympique de Marseille",
-      "marcador": "2–3",
+      "fecha": "28/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "FC Arouca vs Rio Ave FC",
+      "jugada": "Gana FC Arouca",
+      "marcador": "0–0",
       "resultado": "LOSS"
     },
     {
-      "fecha": "22/11/2026",
-      "liga": "Bundesliga",
-      "partido": "SV Werder Bremen vs Hamburger SV",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "4–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "22/11/2026",
-      "liga": "Bundesliga",
-      "partido": "FC Augsburg vs 1. FSV Mainz 05",
+      "fecha": "28/11/2026",
+      "liga": "Ligue 1",
+      "partido": "Le Mans FC vs Lille OSC",
       "jugada": "Uno o más (+0.5)",
-      "marcador": "3–1",
+      "marcador": "2–1",
       "resultado": "WIN"
     }
   ]
