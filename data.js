@@ -1,27 +1,27 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "30/11/2026 10:07",
+  "generado": "01/12/2026 10:00",
   "estadisticas": {
     "global": {
-      "jugadas": 220,
-      "aciertos": 178,
+      "jugadas": 225,
+      "aciertos": 182,
       "pct": 80.9
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 156,
-        "aciertos": 126,
-        "pct": 80.8
+        "jugadas": 159,
+        "aciertos": 128,
+        "pct": 80.5
       },
       "Baja": {
-        "jugadas": 25,
-        "aciertos": 21,
-        "pct": 84.0
+        "jugadas": 26,
+        "aciertos": 22,
+        "pct": 84.6
       },
       "Doble oportunidad": {
-        "jugadas": 30,
-        "aciertos": 25,
-        "pct": 83.3
+        "jugadas": 31,
+        "aciertos": 26,
+        "pct": 83.9
       },
       "Fijo": {
         "jugadas": 9,
@@ -31,16 +31,16 @@ window.TYPHI_DATA = {
     },
     "por_liga": [
       {
-        "liga": "Premier League",
+        "liga": "La Liga",
         "jugadas": 40,
         "aciertos": 35,
         "pct": 87.5
       },
       {
-        "liga": "La Liga",
-        "jugadas": 39,
-        "aciertos": 34,
-        "pct": 87.2
+        "liga": "Premier League",
+        "jugadas": 40,
+        "aciertos": 35,
+        "pct": 87.5
       },
       {
         "liga": "Ligue 1",
@@ -50,15 +50,15 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Serie A",
-        "jugadas": 45,
-        "aciertos": 37,
-        "pct": 82.2
+        "jugadas": 47,
+        "aciertos": 38,
+        "pct": 80.9
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 24,
-        "aciertos": 18,
-        "pct": 75.0
+        "jugadas": 26,
+        "aciertos": 20,
+        "pct": 76.9
       },
       {
         "liga": "Bundesliga",
@@ -70,46 +70,64 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "Casa Pia AC vs Sporting Clube de Braga",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata Sporting Clube de Braga",
-        "probabilidad": 81.2,
-        "xg_local": 0.3,
-        "xg_visita": 3.6,
-        "kickoff": "2026-11-30T20:15:00Z"
-      },
-      {
-        "rol": "Los 2 Más Fijos · #2",
-        "liga": "Primeira Liga",
-        "partido": "Sport Lisboa e Benfica vs FC Famalicão",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 87.5,
-        "xg_local": 3.2,
-        "xg_visita": 1.4,
-        "kickoff": "2026-11-30T20:15:00Z"
-      },
-      {
-        "rol": "Trío de Oro · Pata 3",
-        "liga": "Serie A",
-        "partido": "Cagliari Calcio vs AC Milan",
+        "liga": "Premier League",
+        "partido": "Coventry City FC vs Ipswich Town FC",
         "tipo": "Alta",
         "jugada": "Uno o más (+0.5)",
-        "probabilidad": 87.5,
-        "xg_local": 1.1,
-        "xg_visita": 2.5,
-        "kickoff": "2026-11-30T19:45:00Z"
+        "probabilidad": 87.0,
+        "xg_local": 1.5,
+        "xg_visita": 2.0,
+        "kickoff": "2026-12-01T20:00:00Z"
       }
     ],
-    "prob_dos_fijos": 71.0,
-    "prob_trio": 62.2
+    "prob_dos_fijos": null,
+    "prob_trio": null
   },
   "auditoria": [
+    {
+      "fecha": "30/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sport Lisboa e Benfica vs FC Famalicão",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "4–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "30/11/2026",
+      "liga": "Primeira Liga",
+      "partido": "Casa Pia AC vs Sporting Clube de Braga",
+      "jugada": "Gana o empata Sporting Clube de Braga",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "30/11/2026",
+      "liga": "La Liga",
+      "partido": "RCD Espanyol de Barcelona vs Getafe CF",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "0–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "30/11/2026",
+      "liga": "Serie A",
+      "partido": "US Lecce vs Atalanta BC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "30/11/2026",
+      "liga": "Serie A",
+      "partido": "Cagliari Calcio vs AC Milan",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "0–1",
+      "resultado": "LOSS"
+    },
     {
       "fecha": "29/11/2026",
       "liga": "Serie A",
@@ -165,46 +183,6 @@ window.TYPHI_DATA = {
       "jugada": "Más de 1 (+1.5)",
       "marcador": "0–2",
       "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Ligue 1",
-      "partido": "Olympique Lyonnais vs AS Monaco FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–3",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Ligue 1",
-      "partido": "Toulouse FC vs Stade Rennais FC 1901",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "3–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Serie A",
-      "partido": "US Sassuolo Calcio vs SSC Napoli",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "0–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Serie A",
-      "partido": "Como 1907 vs Juventus FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "3–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Serie A",
-      "partido": "Udinese Calcio vs ACF Fiorentina",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–0",
-      "resultado": "LOSS"
     }
   ]
 };
