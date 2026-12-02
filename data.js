@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "02/12/2026 08:36",
+  "generado": "02/12/2026 08:46",
   "estadisticas": {
     "global": {
-      "jugadas": 225,
-      "aciertos": 183,
-      "pct": 81.3
+      "jugadas": 226,
+      "aciertos": 184,
+      "pct": 81.4
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 159,
-        "aciertos": 129,
-        "pct": 81.1
+        "jugadas": 160,
+        "aciertos": 130,
+        "pct": 81.2
       },
       "Baja": {
         "jugadas": 26,
@@ -31,13 +31,13 @@ window.TYPHI_DATA = {
     },
     "por_liga": [
       {
-        "liga": "La Liga",
-        "jugadas": 40,
-        "aciertos": 35,
-        "pct": 87.5
+        "liga": "Premier League",
+        "jugadas": 41,
+        "aciertos": 36,
+        "pct": 87.8
       },
       {
-        "liga": "Premier League",
+        "liga": "La Liga",
         "jugadas": 40,
         "aciertos": 35,
         "pct": 87.5
@@ -110,6 +110,14 @@ window.TYPHI_DATA = {
     "prob_trio": 66.4
   },
   "auditoria": [
+    {
+      "fecha": "01/12/2026",
+      "liga": "Premier League",
+      "partido": "Coventry City FC vs Ipswich Town FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–0",
+      "resultado": "WIN"
+    },
     {
       "fecha": "30/11/2026",
       "liga": "Primeira Liga",
@@ -197,14 +205,6 @@ window.TYPHI_DATA = {
       "jugada": "Más de 2 (+2.5)",
       "marcador": "2–0",
       "resultado": "LOSS"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Ligue 1",
-      "partido": "AJ Auxerre vs Olympique de Marseille",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "0–2",
-      "resultado": "WIN"
     }
   ]
 };
