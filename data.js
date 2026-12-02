@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "01/12/2026 10:00",
+  "generado": "02/12/2026 08:36",
   "estadisticas": {
     "global": {
       "jugadas": 225,
-      "aciertos": 182,
-      "pct": 80.9
+      "aciertos": 183,
+      "pct": 81.3
     },
     "por_tipo": {
       "Alta": {
         "jugadas": 159,
-        "aciertos": 128,
-        "pct": 80.5
+        "aciertos": 129,
+        "pct": 81.1
       },
       "Baja": {
         "jugadas": 26,
@@ -51,8 +51,8 @@ window.TYPHI_DATA = {
       {
         "liga": "Serie A",
         "jugadas": 47,
-        "aciertos": 38,
-        "pct": 80.9
+        "aciertos": 39,
+        "pct": 83.0
       },
       {
         "liga": "Primeira Liga",
@@ -70,29 +70,51 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-02",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Premier League",
-        "partido": "Coventry City FC vs Ipswich Town FC",
+        "partido": "Liverpool FC vs Sunderland AFC",
+        "tipo": "Fijo",
+        "jugada": "Gana Liverpool FC",
+        "probabilidad": 86.2,
+        "xg_local": 3.8,
+        "xg_visita": -0.1,
+        "kickoff": "2026-12-02T19:30:00Z"
+      },
+      {
+        "rol": "Los 2 Más Fijos · #2",
+        "liga": "La Liga",
+        "partido": "FC Barcelona vs Club Atlético de Madrid",
         "tipo": "Alta",
-        "jugada": "Uno o más (+0.5)",
-        "probabilidad": 87.0,
-        "xg_local": 1.5,
-        "xg_visita": 2.0,
-        "kickoff": "2026-12-01T20:00:00Z"
+        "jugada": "Más de 2 (+2.5)",
+        "probabilidad": 88.0,
+        "xg_local": 3.9,
+        "xg_visita": 3.1,
+        "kickoff": "2026-12-02T20:30:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "Premier League",
+        "partido": "Brentford FC vs Arsenal FC",
+        "tipo": "Alta",
+        "jugada": "Más de 1 (+1.5)",
+        "probabilidad": 87.5,
+        "xg_local": 2.4,
+        "xg_visita": 2.2,
+        "kickoff": "2026-12-02T20:15:00Z"
       }
     ],
-    "prob_dos_fijos": null,
-    "prob_trio": null
+    "prob_dos_fijos": 75.9,
+    "prob_trio": 66.4
   },
   "auditoria": [
     {
       "fecha": "30/11/2026",
       "liga": "Primeira Liga",
       "partido": "Sport Lisboa e Benfica vs FC Famalicão",
-      "jugada": "Más de 2 (+2.5)",
+      "jugada": "Más de 1 (+1.5)",
       "marcador": "4–0",
       "resultado": "WIN"
     },
@@ -124,9 +146,9 @@ window.TYPHI_DATA = {
       "fecha": "30/11/2026",
       "liga": "Serie A",
       "partido": "Cagliari Calcio vs AC Milan",
-      "jugada": "Más de 1 (+1.5)",
+      "jugada": "Uno o más (+0.5)",
       "marcador": "0–1",
-      "resultado": "LOSS"
+      "resultado": "WIN"
     },
     {
       "fecha": "29/11/2026",
