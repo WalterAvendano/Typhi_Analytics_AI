@@ -1,22 +1,22 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "02/12/2026 08:46",
+  "generado": "03/12/2026 10:02",
   "estadisticas": {
     "global": {
-      "jugadas": 226,
-      "aciertos": 184,
+      "jugadas": 236,
+      "aciertos": 192,
       "pct": 81.4
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 160,
-        "aciertos": 130,
-        "pct": 81.2
+        "jugadas": 168,
+        "aciertos": 136,
+        "pct": 81.0
       },
       "Baja": {
-        "jugadas": 26,
-        "aciertos": 22,
-        "pct": 84.6
+        "jugadas": 27,
+        "aciertos": 23,
+        "pct": 85.2
       },
       "Doble oportunidad": {
         "jugadas": 31,
@@ -24,23 +24,23 @@ window.TYPHI_DATA = {
         "pct": 83.9
       },
       "Fijo": {
-        "jugadas": 9,
-        "aciertos": 6,
-        "pct": 66.7
+        "jugadas": 10,
+        "aciertos": 7,
+        "pct": 70.0
       }
     },
     "por_liga": [
       {
-        "liga": "Premier League",
-        "jugadas": 41,
-        "aciertos": 36,
-        "pct": 87.8
+        "liga": "La Liga",
+        "jugadas": 42,
+        "aciertos": 37,
+        "pct": 88.1
       },
       {
-        "liga": "La Liga",
-        "jugadas": 40,
-        "aciertos": 35,
-        "pct": 87.5
+        "liga": "Premier League",
+        "jugadas": 49,
+        "aciertos": 42,
+        "pct": 85.7
       },
       {
         "liga": "Ligue 1",
@@ -70,46 +70,104 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Premier League",
-        "partido": "Liverpool FC vs Sunderland AFC",
-        "tipo": "Fijo",
-        "jugada": "Gana Liverpool FC",
-        "probabilidad": 86.2,
-        "xg_local": 3.8,
-        "xg_visita": -0.1,
-        "kickoff": "2026-12-02T19:30:00Z"
-      },
-      {
-        "rol": "Los 2 Más Fijos · #2",
-        "liga": "La Liga",
-        "partido": "FC Barcelona vs Club Atlético de Madrid",
-        "tipo": "Alta",
-        "jugada": "Más de 2 (+2.5)",
-        "probabilidad": 88.0,
-        "xg_local": 3.9,
-        "xg_visita": 3.1,
-        "kickoff": "2026-12-02T20:30:00Z"
-      },
-      {
-        "rol": "Trío de Oro · Pata 3",
-        "liga": "Premier League",
-        "partido": "Brentford FC vs Arsenal FC",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 87.5,
-        "xg_local": 2.4,
-        "xg_visita": 2.2,
-        "kickoff": "2026-12-02T20:15:00Z"
+        "partido": "Tottenham Hotspur FC vs Fulham FC",
+        "tipo": "Baja",
+        "jugada": "Menos de 4 (-3.5)",
+        "probabilidad": 85.5,
+        "xg_local": 1.4,
+        "xg_visita": -0.2,
+        "kickoff": "2026-12-03T20:00:00Z"
       }
     ],
-    "prob_dos_fijos": 75.9,
-    "prob_trio": 66.4
+    "prob_dos_fijos": null,
+    "prob_trio": null
   },
   "auditoria": [
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Hull City AFC vs Nottingham Forest FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Brentford FC vs Arsenal FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "AFC Bournemouth vs Brighton & Hove Albion FC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "0–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Newcastle United FC vs Manchester United FC",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Manchester City FC vs Leeds United FC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Liverpool FC vs Sunderland AFC",
+      "jugada": "Gana Liverpool FC",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Chelsea FC vs Crystal Palace FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "Premier League",
+      "partido": "Aston Villa FC vs Everton FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "La Liga",
+      "partido": "Real Sociedad de Fútbol vs Real Madrid CF",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "0–4",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "02/12/2026",
+      "liga": "La Liga",
+      "partido": "FC Barcelona vs Club Atlético de Madrid",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "01/12/2026",
       "liga": "Premier League",
@@ -125,86 +183,6 @@ window.TYPHI_DATA = {
       "jugada": "Más de 1 (+1.5)",
       "marcador": "4–0",
       "resultado": "WIN"
-    },
-    {
-      "fecha": "30/11/2026",
-      "liga": "Primeira Liga",
-      "partido": "Casa Pia AC vs Sporting Clube de Braga",
-      "jugada": "Gana o empata Sporting Clube de Braga",
-      "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "30/11/2026",
-      "liga": "La Liga",
-      "partido": "RCD Espanyol de Barcelona vs Getafe CF",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "0–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "30/11/2026",
-      "liga": "Serie A",
-      "partido": "US Lecce vs Atalanta BC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "30/11/2026",
-      "liga": "Serie A",
-      "partido": "Cagliari Calcio vs AC Milan",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Serie A",
-      "partido": "AS Roma vs AC Monza",
-      "jugada": "Gana o empata AS Roma",
-      "marcador": "4–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Bundesliga",
-      "partido": "TSG 1899 Hoffenheim vs FC Augsburg",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "0–4",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Bundesliga",
-      "partido": "Borussia Dortmund vs Bayer 04 Leverkusen",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Bundesliga",
-      "partido": "SC Freiburg vs RB Leipzig",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Primeira Liga",
-      "partido": "Gil Vicente FC vs GD Estoril Praia",
-      "jugada": "Gana o empata Gil Vicente FC",
-      "marcador": "4–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/11/2026",
-      "liga": "Primeira Liga",
-      "partido": "FC Porto vs Sporting Clube de Portugal",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–0",
-      "resultado": "LOSS"
     }
   ]
 };
