@@ -1,10 +1,10 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "03/12/2026 10:02",
+  "generado": "04/12/2026 10:24",
   "estadisticas": {
     "global": {
-      "jugadas": 236,
-      "aciertos": 192,
+      "jugadas": 237,
+      "aciertos": 193,
       "pct": 81.4
     },
     "por_tipo": {
@@ -14,9 +14,9 @@ window.TYPHI_DATA = {
         "pct": 81.0
       },
       "Baja": {
-        "jugadas": 27,
-        "aciertos": 23,
-        "pct": 85.2
+        "jugadas": 28,
+        "aciertos": 24,
+        "pct": 85.7
       },
       "Doble oportunidad": {
         "jugadas": 31,
@@ -38,9 +38,9 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 49,
-        "aciertos": 42,
-        "pct": 85.7
+        "jugadas": 50,
+        "aciertos": 43,
+        "pct": 86.0
       },
       {
         "liga": "Ligue 1",
@@ -70,24 +70,54 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Premier League",
-        "partido": "Tottenham Hotspur FC vs Fulham FC",
-        "tipo": "Baja",
-        "jugada": "Menos de 4 (-3.5)",
-        "probabilidad": 85.5,
-        "xg_local": 1.4,
-        "xg_visita": -0.2,
-        "kickoff": "2026-12-03T20:00:00Z"
+        "liga": "Primeira Liga",
+        "partido": "Sporting Clube de Portugal vs CS Marítimo",
+        "tipo": "Fijo",
+        "jugada": "Gana Sporting Clube de Portugal",
+        "probabilidad": 86.5,
+        "xg_local": 4.0,
+        "xg_visita": 0.0,
+        "kickoff": "2026-12-04T20:15:00Z"
+      },
+      {
+        "rol": "Los 2 Más Fijos · #2",
+        "liga": "Bundesliga",
+        "partido": "FC Bayern München vs SC Paderborn 07",
+        "tipo": "Fijo",
+        "jugada": "Gana FC Bayern München",
+        "probabilidad": 85.3,
+        "xg_local": 4.6,
+        "xg_visita": 1.0,
+        "kickoff": "2026-12-04T19:30:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "La Liga",
+        "partido": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+        "tipo": "Alta",
+        "jugada": "Uno o más (+0.5)",
+        "probabilidad": 88.0,
+        "xg_local": 2.3,
+        "xg_visita": 1.4,
+        "kickoff": "2026-12-04T20:00:00Z"
       }
     ],
-    "prob_dos_fijos": null,
-    "prob_trio": null
+    "prob_dos_fijos": 73.8,
+    "prob_trio": 64.9
   },
   "auditoria": [
+    {
+      "fecha": "03/12/2026",
+      "liga": "Premier League",
+      "partido": "Tottenham Hotspur FC vs Fulham FC",
+      "jugada": "Menos de 4 (-3.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "02/12/2026",
       "liga": "Premier League",
@@ -174,14 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Coventry City FC vs Ipswich Town FC",
       "jugada": "Uno o más (+0.5)",
       "marcador": "2–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "30/11/2026",
-      "liga": "Primeira Liga",
-      "partido": "Sport Lisboa e Benfica vs FC Famalicão",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "4–0",
       "resultado": "WIN"
     }
   ]
