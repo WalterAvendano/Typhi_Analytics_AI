@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "04/12/2026 10:24",
+  "generado": "04/12/2026 19:21",
   "estadisticas": {
     "global": {
-      "jugadas": 237,
-      "aciertos": 193,
-      "pct": 81.4
+      "jugadas": 242,
+      "aciertos": 196,
+      "pct": 81.0
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 168,
-        "aciertos": 136,
-        "pct": 81.0
+        "jugadas": 171,
+        "aciertos": 137,
+        "pct": 80.1
       },
       "Baja": {
         "jugadas": 28,
@@ -24,17 +24,17 @@ window.TYPHI_DATA = {
         "pct": 83.9
       },
       "Fijo": {
-        "jugadas": 10,
-        "aciertos": 7,
-        "pct": 70.0
+        "jugadas": 12,
+        "aciertos": 9,
+        "pct": 75.0
       }
     },
     "por_liga": [
       {
         "liga": "La Liga",
-        "jugadas": 42,
-        "aciertos": 37,
-        "pct": 88.1
+        "jugadas": 43,
+        "aciertos": 38,
+        "pct": 88.4
       },
       {
         "liga": "Premier League",
@@ -43,73 +43,113 @@ window.TYPHI_DATA = {
         "pct": 86.0
       },
       {
-        "liga": "Ligue 1",
-        "jugadas": 36,
-        "aciertos": 30,
-        "pct": 83.3
+        "liga": "Serie A",
+        "jugadas": 48,
+        "aciertos": 39,
+        "pct": 81.2
       },
       {
-        "liga": "Serie A",
-        "jugadas": 47,
-        "aciertos": 39,
-        "pct": 83.0
+        "liga": "Ligue 1",
+        "jugadas": 37,
+        "aciertos": 30,
+        "pct": 81.1
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 26,
-        "aciertos": 20,
-        "pct": 76.9
+        "jugadas": 27,
+        "aciertos": 21,
+        "pct": 77.8
       },
       {
         "liga": "Bundesliga",
-        "jugadas": 36,
-        "aciertos": 24,
-        "pct": 66.7
+        "jugadas": 37,
+        "aciertos": 25,
+        "pct": 67.6
       }
     ],
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "Sporting Clube de Portugal vs CS Marítimo",
+        "liga": "Ligue 1",
+        "partido": "Lille OSC vs AJ Auxerre",
         "tipo": "Fijo",
-        "jugada": "Gana Sporting Clube de Portugal",
-        "probabilidad": 86.5,
-        "xg_local": 4.0,
-        "xg_visita": 0.0,
-        "kickoff": "2026-12-04T20:15:00Z"
+        "jugada": "Gana Lille OSC",
+        "probabilidad": 88.0,
+        "xg_local": 4.4,
+        "xg_visita": -0.1,
+        "kickoff": "2026-12-05T16:15:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
         "liga": "Bundesliga",
-        "partido": "FC Bayern München vs SC Paderborn 07",
+        "partido": "Bayer 04 Leverkusen vs Borussia Mönchengladbach",
         "tipo": "Fijo",
-        "jugada": "Gana FC Bayern München",
-        "probabilidad": 85.3,
+        "jugada": "Gana Bayer 04 Leverkusen",
+        "probabilidad": 87.4,
         "xg_local": 4.6,
-        "xg_visita": 1.0,
-        "kickoff": "2026-12-04T19:30:00Z"
+        "xg_visita": 0.3,
+        "kickoff": "2026-12-05T14:30:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "La Liga",
-        "partido": "Deportivo Alavés vs RCD Espanyol de Barcelona",
-        "tipo": "Alta",
-        "jugada": "Uno o más (+0.5)",
-        "probabilidad": 88.0,
-        "xg_local": 2.3,
+        "liga": "Bundesliga",
+        "partido": "RB Leipzig vs 1. FSV Mainz 05",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata RB Leipzig",
+        "probabilidad": 82.0,
+        "xg_local": 4.9,
         "xg_visita": 1.4,
-        "kickoff": "2026-12-04T20:00:00Z"
+        "kickoff": "2026-12-05T14:30:00Z"
       }
     ],
-    "prob_dos_fijos": 73.8,
-    "prob_trio": 64.9
+    "prob_dos_fijos": 76.9,
+    "prob_trio": 63.1
   },
   "auditoria": [
+    {
+      "fecha": "04/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sporting Clube de Portugal vs CS Marítimo",
+      "jugada": "Gana Sporting Clube de Portugal",
+      "marcador": "3–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "04/12/2026",
+      "liga": "Bundesliga",
+      "partido": "FC Bayern München vs SC Paderborn 07",
+      "jugada": "Gana FC Bayern München",
+      "marcador": "1–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "04/12/2026",
+      "liga": "Ligue 1",
+      "partido": "Toulouse FC vs Paris Saint-Germain FC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "0–2",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "04/12/2026",
+      "liga": "Serie A",
+      "partido": "Bologna FC 1909 vs AS Roma",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "1–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "04/12/2026",
+      "liga": "La Liga",
+      "partido": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–2",
+      "resultado": "WIN"
+    },
     {
       "fecha": "03/12/2026",
       "liga": "Premier League",
@@ -164,46 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Liverpool FC vs Sunderland AFC",
       "jugada": "Gana Liverpool FC",
       "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "02/12/2026",
-      "liga": "Premier League",
-      "partido": "Chelsea FC vs Crystal Palace FC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "02/12/2026",
-      "liga": "Premier League",
-      "partido": "Aston Villa FC vs Everton FC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "02/12/2026",
-      "liga": "La Liga",
-      "partido": "Real Sociedad de Fútbol vs Real Madrid CF",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "0–4",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "02/12/2026",
-      "liga": "La Liga",
-      "partido": "FC Barcelona vs Club Atlético de Madrid",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "01/12/2026",
-      "liga": "Premier League",
-      "partido": "Coventry City FC vs Ipswich Town FC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "2–0",
       "resultado": "WIN"
     }
   ]
