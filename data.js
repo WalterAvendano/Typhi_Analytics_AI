@@ -1,6 +1,6 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "05/12/2026 08:03",
+  "generado": "05/12/2026 08:07",
   "estadisticas": {
     "global": {
       "jugadas": 242,
