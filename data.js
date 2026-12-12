@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "11/12/2026 20:57",
+  "generado": "12/12/2026 08:30",
   "estadisticas": {
     "global": {
-      "jugadas": 299,
-      "aciertos": 242,
-      "pct": 80.9
+      "jugadas": 300,
+      "aciertos": 243,
+      "pct": 81.0
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 201,
-        "aciertos": 162,
-        "pct": 80.6
+        "jugadas": 202,
+        "aciertos": 163,
+        "pct": 80.7
       },
       "Baja": {
         "jugadas": 41,
@@ -62,38 +62,68 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Bundesliga",
-        "jugadas": 45,
-        "aciertos": 32,
-        "pct": 71.1
+        "jugadas": 46,
+        "aciertos": 33,
+        "pct": 71.7
       }
     ],
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
+        "liga": "La Liga",
+        "partido": "Málaga CF vs FC Barcelona",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata FC Barcelona",
+        "probabilidad": 82.8,
+        "xg_local": 1.0,
+        "xg_visita": 4.7,
+        "kickoff": "2026-12-12T17:30:00Z"
+      },
+      {
+        "rol": "Los 2 Más Fijos · #2",
         "liga": "Bundesliga",
-        "partido": "Hamburger SV vs FC Schalke 04",
-        "tipo": "Alta",
-        "jugada": "Uno o más (+0.5)",
-        "probabilidad": 85.0,
-        "xg_local": 2.7,
+        "partido": "VfB Stuttgart vs 1. FC Union Berlin",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata VfB Stuttgart",
+        "probabilidad": 79.6,
+        "xg_local": 3.3,
         "xg_visita": 0.4,
-        "kickoff": "2026-12-11T19:30:00Z"
+        "kickoff": "2026-12-12T14:30:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "Ligue 1",
+        "partido": "Stade Brestois 29 vs ES Troyes AC",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata Stade Brestois 29",
+        "probabilidad": 79.2,
+        "xg_local": 2.6,
+        "xg_visita": -0.2,
+        "kickoff": "2026-12-12T19:45:00Z"
       }
     ],
-    "prob_dos_fijos": null,
-    "prob_trio": null
+    "prob_dos_fijos": 65.9,
+    "prob_trio": 52.2
   },
   "auditoria": [
+    {
+      "fecha": "11/12/2026",
+      "liga": "Bundesliga",
+      "partido": "Hamburger SV vs FC Schalke 04",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–3",
+      "resultado": "WIN"
+    },
     {
       "fecha": "11/12/2026",
       "liga": "Primeira Liga",
       "partido": "Académico de Viseu FC vs FC Arouca",
       "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–1",
+      "marcador": null,
       "resultado": "WIN"
     },
     {
@@ -101,7 +131,7 @@ window.TYPHI_DATA = {
       "liga": "Ligue 1",
       "partido": "AJ Auxerre vs Toulouse FC",
       "jugada": "Menos de 5 (-4.5)",
-      "marcador": "1–1",
+      "marcador": null,
       "resultado": "WIN"
     },
     {
@@ -109,7 +139,7 @@ window.TYPHI_DATA = {
       "liga": "Serie A",
       "partido": "Udinese Calcio vs Frosinone Calcio",
       "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–3",
+      "marcador": null,
       "resultado": "WIN"
     },
     {
@@ -117,7 +147,7 @@ window.TYPHI_DATA = {
       "liga": "La Liga",
       "partido": "Elche CF vs Sevilla FC",
       "jugada": "Más de 2 (+2.5)",
-      "marcador": "0–0",
+      "marcador": null,
       "resultado": "LOSS"
     },
     {
@@ -173,14 +203,6 @@ window.TYPHI_DATA = {
       "liga": "Serie A",
       "partido": "SS Lazio vs Atalanta BC",
       "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "06/12/2026",
-      "liga": "Serie A",
-      "partido": "Genoa CFC vs Torino FC",
-      "jugada": "Menos de 5 (-4.5)",
       "marcador": "2–2",
       "resultado": "WIN"
     }
