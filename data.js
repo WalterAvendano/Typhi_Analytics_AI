@@ -1,22 +1,22 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "11/12/2026 10:23",
+  "generado": "11/12/2026 20:57",
   "estadisticas": {
     "global": {
-      "jugadas": 295,
-      "aciertos": 239,
-      "pct": 81.0
+      "jugadas": 299,
+      "aciertos": 242,
+      "pct": 80.9
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 198,
-        "aciertos": 160,
-        "pct": 80.8
+        "jugadas": 201,
+        "aciertos": 162,
+        "pct": 80.6
       },
       "Baja": {
-        "jugadas": 40,
-        "aciertos": 34,
-        "pct": 85.0
+        "jugadas": 41,
+        "aciertos": 35,
+        "pct": 85.4
       },
       "Doble oportunidad": {
         "jugadas": 42,
@@ -32,9 +32,9 @@ window.TYPHI_DATA = {
     "por_liga": [
       {
         "liga": "La Liga",
-        "jugadas": 53,
+        "jugadas": 54,
         "aciertos": 48,
-        "pct": 90.6
+        "pct": 88.9
       },
       {
         "liga": "Premier League",
@@ -44,21 +44,21 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Serie A",
-        "jugadas": 57,
-        "aciertos": 47,
-        "pct": 82.5
+        "jugadas": 58,
+        "aciertos": 48,
+        "pct": 82.8
       },
       {
         "liga": "Ligue 1",
-        "jugadas": 45,
-        "aciertos": 35,
-        "pct": 77.8
+        "jugadas": 46,
+        "aciertos": 36,
+        "pct": 78.3
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 35,
-        "aciertos": 27,
-        "pct": 77.1
+        "jugadas": 36,
+        "aciertos": 28,
+        "pct": 77.8
       },
       {
         "liga": "Bundesliga",
@@ -74,17 +74,6 @@ window.TYPHI_DATA = {
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "Académico de Viseu FC vs FC Arouca",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 88.0,
-        "xg_local": 2.1,
-        "xg_visita": 2.9,
-        "kickoff": "2026-12-11T20:15:00Z"
-      },
-      {
-        "rol": "Los 2 Más Fijos · #2",
         "liga": "Bundesliga",
         "partido": "Hamburger SV vs FC Schalke 04",
         "tipo": "Alta",
@@ -93,23 +82,44 @@ window.TYPHI_DATA = {
         "xg_local": 2.7,
         "xg_visita": 0.4,
         "kickoff": "2026-12-11T19:30:00Z"
-      },
-      {
-        "rol": "Trío de Oro · Pata 3",
-        "liga": "La Liga",
-        "partido": "Elche CF vs Sevilla FC",
-        "tipo": "Alta",
-        "jugada": "Más de 2 (+2.5)",
-        "probabilidad": 85.0,
-        "xg_local": 1.9,
-        "xg_visita": 3.2,
-        "kickoff": "2026-12-11T20:00:00Z"
       }
     ],
-    "prob_dos_fijos": 74.8,
-    "prob_trio": 63.6
+    "prob_dos_fijos": null,
+    "prob_trio": null
   },
   "auditoria": [
+    {
+      "fecha": "11/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Académico de Viseu FC vs FC Arouca",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "11/12/2026",
+      "liga": "Ligue 1",
+      "partido": "AJ Auxerre vs Toulouse FC",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "11/12/2026",
+      "liga": "Serie A",
+      "partido": "Udinese Calcio vs Frosinone Calcio",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–3",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "11/12/2026",
+      "liga": "La Liga",
+      "partido": "Elche CF vs Sevilla FC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "0–0",
+      "resultado": "LOSS"
+    },
     {
       "fecha": "09/12/2026",
       "liga": "La Liga",
@@ -172,38 +182,6 @@ window.TYPHI_DATA = {
       "partido": "Genoa CFC vs Torino FC",
       "jugada": "Menos de 5 (-4.5)",
       "marcador": "2–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "06/12/2026",
-      "liga": "Bundesliga",
-      "partido": "FC Schalke 04 vs Borussia Dortmund",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "0–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "06/12/2026",
-      "liga": "Bundesliga",
-      "partido": "SV 07 Elversberg vs VfB Stuttgart",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "5–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "06/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "CF Estrela da Amadora vs Gil Vicente FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "06/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "FC Famalicão vs Académico de Viseu FC",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "3–1",
       "resultado": "WIN"
     }
   ]
