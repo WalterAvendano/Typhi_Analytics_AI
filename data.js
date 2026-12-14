@@ -1,27 +1,27 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "12/12/2026 08:30",
+  "generado": "14/12/2026 08:49",
   "estadisticas": {
     "global": {
-      "jugadas": 300,
-      "aciertos": 243,
-      "pct": 81.0
+      "jugadas": 347,
+      "aciertos": 285,
+      "pct": 82.1
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 202,
-        "aciertos": 163,
-        "pct": 80.7
+        "jugadas": 235,
+        "aciertos": 192,
+        "pct": 81.7
       },
       "Baja": {
-        "jugadas": 41,
-        "aciertos": 35,
-        "pct": 85.4
+        "jugadas": 47,
+        "aciertos": 41,
+        "pct": 87.2
       },
       "Doble oportunidad": {
-        "jugadas": 42,
-        "aciertos": 34,
-        "pct": 81.0
+        "jugadas": 50,
+        "aciertos": 41,
+        "pct": 82.0
       },
       "Fijo": {
         "jugadas": 15,
@@ -32,178 +32,178 @@ window.TYPHI_DATA = {
     "por_liga": [
       {
         "liga": "La Liga",
-        "jugadas": 54,
-        "aciertos": 48,
-        "pct": 88.9
-      },
-      {
-        "liga": "Premier League",
-        "jugadas": 60,
-        "aciertos": 50,
-        "pct": 83.3
+        "jugadas": 62,
+        "aciertos": 55,
+        "pct": 88.7
       },
       {
         "liga": "Serie A",
-        "jugadas": 58,
-        "aciertos": 48,
-        "pct": 82.8
+        "jugadas": 65,
+        "aciertos": 55,
+        "pct": 84.6
       },
       {
-        "liga": "Ligue 1",
-        "jugadas": 46,
-        "aciertos": 36,
-        "pct": 78.3
+        "liga": "Premier League",
+        "jugadas": 69,
+        "aciertos": 58,
+        "pct": 84.1
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 36,
-        "aciertos": 28,
-        "pct": 77.8
+        "jugadas": 43,
+        "aciertos": 35,
+        "pct": 81.4
       },
       {
         "liga": "Bundesliga",
-        "jugadas": 46,
-        "aciertos": 33,
-        "pct": 71.7
+        "jugadas": 54,
+        "aciertos": 41,
+        "pct": 75.9
+      },
+      {
+        "liga": "Ligue 1",
+        "jugadas": 54,
+        "aciertos": 41,
+        "pct": 75.9
       }
     ],
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "La Liga",
-        "partido": "Málaga CF vs FC Barcelona",
+        "liga": "Serie A",
+        "partido": "Juventus FC vs AC Monza",
         "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata FC Barcelona",
-        "probabilidad": 82.8,
-        "xg_local": 1.0,
-        "xg_visita": 4.7,
-        "kickoff": "2026-12-12T17:30:00Z"
+        "jugada": "Gana o empata Juventus FC",
+        "probabilidad": 79.6,
+        "xg_local": 3.8,
+        "xg_visita": 0.9,
+        "kickoff": "2026-12-14T19:45:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
-        "liga": "Bundesliga",
-        "partido": "VfB Stuttgart vs 1. FC Union Berlin",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata VfB Stuttgart",
-        "probabilidad": 79.6,
-        "xg_local": 3.3,
-        "xg_visita": 0.4,
-        "kickoff": "2026-12-12T14:30:00Z"
+        "liga": "Serie A",
+        "partido": "Atalanta BC vs Genoa CFC",
+        "tipo": "Alta",
+        "jugada": "Más de 2 (+2.5)",
+        "probabilidad": 88.0,
+        "xg_local": 2.9,
+        "xg_visita": 2.8,
+        "kickoff": "2026-12-14T17:30:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "Ligue 1",
-        "partido": "Stade Brestois 29 vs ES Troyes AC",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata Stade Brestois 29",
-        "probabilidad": 79.2,
-        "xg_local": 2.6,
-        "xg_visita": -0.2,
-        "kickoff": "2026-12-12T19:45:00Z"
+        "liga": "Primeira Liga",
+        "partido": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+        "tipo": "Alta",
+        "jugada": "Más de 1 (+1.5)",
+        "probabilidad": 86.0,
+        "xg_local": 3.2,
+        "xg_visita": 1.1,
+        "kickoff": "2026-12-14T20:15:00Z"
       }
     ],
-    "prob_dos_fijos": 65.9,
-    "prob_trio": 52.2
+    "prob_dos_fijos": 70.0,
+    "prob_trio": 60.2
   },
   "auditoria": [
     {
-      "fecha": "11/12/2026",
+      "fecha": "13/12/2026",
       "liga": "Bundesliga",
-      "partido": "Hamburger SV vs FC Schalke 04",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "1–3",
+      "partido": "1. FSV Mainz 05 vs SC Freiburg",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "1–4",
       "resultado": "WIN"
     },
     {
-      "fecha": "11/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Académico de Viseu FC vs FC Arouca",
+      "fecha": "13/12/2026",
+      "liga": "Bundesliga",
+      "partido": "SV Werder Bremen vs Bayer 04 Leverkusen",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "0–3",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Bundesliga",
+      "partido": "TSG 1899 Hoffenheim vs FC Bayern München",
       "jugada": "Más de 1 (+1.5)",
-      "marcador": null,
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "11/12/2026",
-      "liga": "Ligue 1",
-      "partido": "AJ Auxerre vs Toulouse FC",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": null,
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "11/12/2026",
-      "liga": "Serie A",
-      "partido": "Udinese Calcio vs Frosinone Calcio",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": null,
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "11/12/2026",
-      "liga": "La Liga",
-      "partido": "Elche CF vs Sevilla FC",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": null,
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "09/12/2026",
-      "liga": "La Liga",
-      "partido": "Rayo Vallecano de Madrid vs Athletic Club",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–5",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "07/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "FC Alverca vs Moreirense FC",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "4–2",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "07/12/2026",
-      "liga": "Serie A",
-      "partido": "ACF Fiorentina vs Cagliari Calcio",
-      "jugada": "Uno o más (+0.5)",
       "marcador": "3–1",
       "resultado": "WIN"
     },
     {
-      "fecha": "07/12/2026",
-      "liga": "Serie A",
-      "partido": "Venezia FC vs US Sassuolo Calcio",
-      "jugada": "Menos de 5 (-4.5)",
+      "fecha": "13/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "FC Porto vs CF Estrela da Amadora",
+      "jugada": "Gana o empata FC Porto",
+      "marcador": "3–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Moreirense FC vs FC Famalicão",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "2–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Vitória SC vs FC Alverca",
+      "jugada": "Uno o más (+0.5)",
       "marcador": "2–1",
       "resultado": "WIN"
     },
     {
-      "fecha": "07/12/2026",
-      "liga": "La Liga",
-      "partido": "Sevilla FC vs Málaga CF",
-      "jugada": "Gana o empata Sevilla FC",
-      "marcador": "6–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "06/12/2026",
+      "fecha": "13/12/2026",
       "liga": "Primeira Liga",
-      "partido": "Rio Ave FC vs Casa Pia AC",
+      "partido": "Casa Pia AC vs CD Nacional",
       "jugada": "Uno o más (+0.5)",
-      "marcador": "2–2",
+      "marcador": "0–1",
       "resultado": "WIN"
     },
     {
-      "fecha": "06/12/2026",
-      "liga": "Serie A",
-      "partido": "SS Lazio vs Atalanta BC",
+      "fecha": "13/12/2026",
+      "liga": "Ligue 1",
+      "partido": "Stade Rennais FC 1901 vs AS Monaco FC",
       "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–2",
+      "marcador": "4–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Ligue 1",
+      "partido": "FC Lorient vs Lille OSC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Ligue 1",
+      "partido": "Olympique Lyonnais vs Olympique de Marseille",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "1–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Serie A",
+      "partido": "Parma Calcio 1913 vs ACF Fiorentina",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "1–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "13/12/2026",
+      "liga": "Serie A",
+      "partido": "SSC Napoli vs AC Milan",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–1",
       "resultado": "WIN"
     }
   ]
