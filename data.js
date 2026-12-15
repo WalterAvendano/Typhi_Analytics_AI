@@ -1,11 +1,11 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "14/12/2026 08:49",
+  "generado": "15/12/2026 13:00",
   "estadisticas": {
     "global": {
-      "jugadas": 347,
-      "aciertos": 285,
-      "pct": 82.1
+      "jugadas": 349,
+      "aciertos": 287,
+      "pct": 82.2
     },
     "por_tipo": {
       "Alta": {
@@ -14,9 +14,9 @@ window.TYPHI_DATA = {
         "pct": 81.7
       },
       "Baja": {
-        "jugadas": 47,
-        "aciertos": 41,
-        "pct": 87.2
+        "jugadas": 49,
+        "aciertos": 43,
+        "pct": 87.8
       },
       "Doble oportunidad": {
         "jugadas": 50,
@@ -32,9 +32,9 @@ window.TYPHI_DATA = {
     "por_liga": [
       {
         "liga": "La Liga",
-        "jugadas": 62,
-        "aciertos": 55,
-        "pct": 88.7
+        "jugadas": 63,
+        "aciertos": 56,
+        "pct": 88.9
       },
       {
         "liga": "Serie A",
@@ -44,9 +44,9 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 69,
-        "aciertos": 58,
-        "pct": 84.1
+        "jugadas": 70,
+        "aciertos": 59,
+        "pct": 84.3
       },
       {
         "liga": "Primeira Liga",
@@ -70,46 +70,62 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-18",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Serie A",
-        "partido": "Juventus FC vs AC Monza",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata Juventus FC",
-        "probabilidad": 79.6,
-        "xg_local": 3.8,
-        "xg_visita": 0.9,
-        "kickoff": "2026-12-14T19:45:00Z"
+        "partido": "Frosinone Calcio vs SS Lazio",
+        "tipo": "Alta",
+        "jugada": "Más de 2 (+2.5)",
+        "probabilidad": 88.0,
+        "xg_local": 3.0,
+        "xg_visita": 3.4,
+        "kickoff": "2026-12-18T17:30:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
         "liga": "Serie A",
-        "partido": "Atalanta BC vs Genoa CFC",
+        "partido": "US Lecce vs FC Internazionale Milano",
         "tipo": "Alta",
         "jugada": "Más de 2 (+2.5)",
         "probabilidad": 88.0,
-        "xg_local": 2.9,
-        "xg_visita": 2.8,
-        "kickoff": "2026-12-14T17:30:00Z"
+        "xg_local": 2.5,
+        "xg_visita": 3.6,
+        "kickoff": "2026-12-18T19:45:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "Primeira Liga",
-        "partido": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+        "liga": "Bundesliga",
+        "partido": "FC Bayern München vs SV Werder Bremen",
         "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 86.0,
-        "xg_local": 3.2,
-        "xg_visita": 1.1,
-        "kickoff": "2026-12-14T20:15:00Z"
+        "jugada": "Más de 2 (+2.5)",
+        "probabilidad": 88.0,
+        "xg_local": 4.1,
+        "xg_visita": 1.7,
+        "kickoff": "2026-12-18T19:30:00Z"
       }
     ],
-    "prob_dos_fijos": 70.0,
-    "prob_trio": 60.2
+    "prob_dos_fijos": 77.4,
+    "prob_trio": 68.1
   },
   "auditoria": [
+    {
+      "fecha": "14/12/2026",
+      "liga": "Premier League",
+      "partido": "Hull City AFC vs Tottenham Hotspur FC",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "2–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "14/12/2026",
+      "liga": "La Liga",
+      "partido": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "13/12/2026",
       "liga": "Bundesliga",
@@ -188,22 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Olympique Lyonnais vs Olympique de Marseille",
       "jugada": "Más de 2 (+2.5)",
       "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Serie A",
-      "partido": "Parma Calcio 1913 vs ACF Fiorentina",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "1–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Serie A",
-      "partido": "SSC Napoli vs AC Milan",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–1",
       "resultado": "WIN"
     }
   ]
