@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "15/12/2026 13:00",
+  "generado": "18/12/2026 09:41",
   "estadisticas": {
     "global": {
-      "jugadas": 349,
-      "aciertos": 287,
-      "pct": 82.2
+      "jugadas": 352,
+      "aciertos": 289,
+      "pct": 82.1
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 235,
-        "aciertos": 192,
-        "pct": 81.7
+        "jugadas": 237,
+        "aciertos": 194,
+        "pct": 81.9
       },
       "Baja": {
         "jugadas": 49,
@@ -19,9 +19,9 @@ window.TYPHI_DATA = {
         "pct": 87.8
       },
       "Doble oportunidad": {
-        "jugadas": 50,
+        "jugadas": 51,
         "aciertos": 41,
-        "pct": 82.0
+        "pct": 80.4
       },
       "Fijo": {
         "jugadas": 15,
@@ -37,22 +37,22 @@ window.TYPHI_DATA = {
         "pct": 88.9
       },
       {
-        "liga": "Serie A",
-        "jugadas": 65,
-        "aciertos": 55,
-        "pct": 84.6
-      },
-      {
         "liga": "Premier League",
         "jugadas": 70,
         "aciertos": 59,
         "pct": 84.3
       },
       {
+        "liga": "Serie A",
+        "jugadas": 67,
+        "aciertos": 56,
+        "pct": 83.6
+      },
+      {
         "liga": "Primeira Liga",
-        "jugadas": 43,
-        "aciertos": 35,
-        "pct": 81.4
+        "jugadas": 44,
+        "aciertos": 36,
+        "pct": 81.8
       },
       {
         "liga": "Bundesliga",
@@ -110,6 +110,30 @@ window.TYPHI_DATA = {
     "prob_trio": 68.1
   },
   "auditoria": [
+    {
+      "fecha": "14/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "3–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "14/12/2026",
+      "liga": "Serie A",
+      "partido": "Atalanta BC vs Genoa CFC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "3–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "14/12/2026",
+      "liga": "Serie A",
+      "partido": "Juventus FC vs AC Monza",
+      "jugada": "Gana o empata Juventus FC",
+      "marcador": "1–2",
+      "resultado": "LOSS"
+    },
     {
       "fecha": "14/12/2026",
       "liga": "Premier League",
@@ -180,30 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Casa Pia AC vs CD Nacional",
       "jugada": "Uno o más (+0.5)",
       "marcador": "0–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Ligue 1",
-      "partido": "Stade Rennais FC 1901 vs AS Monaco FC",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "4–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Ligue 1",
-      "partido": "FC Lorient vs Lille OSC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "2–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Ligue 1",
-      "partido": "Olympique Lyonnais vs Olympique de Marseille",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "1–2",
       "resultado": "WIN"
     }
   ]
