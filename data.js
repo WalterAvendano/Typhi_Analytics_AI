@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "18/12/2026 09:41",
+  "generado": "19/12/2026 09:17",
   "estadisticas": {
     "global": {
-      "jugadas": 352,
-      "aciertos": 289,
-      "pct": 82.1
+      "jugadas": 355,
+      "aciertos": 291,
+      "pct": 82.0
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 237,
-        "aciertos": 194,
-        "pct": 81.9
+        "jugadas": 240,
+        "aciertos": 196,
+        "pct": 81.7
       },
       "Baja": {
         "jugadas": 49,
@@ -44,9 +44,9 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Serie A",
-        "jugadas": 67,
-        "aciertos": 56,
-        "pct": 83.6
+        "jugadas": 69,
+        "aciertos": 58,
+        "pct": 84.1
       },
       {
         "liga": "Primeira Liga",
@@ -55,61 +55,85 @@ window.TYPHI_DATA = {
         "pct": 81.8
       },
       {
-        "liga": "Bundesliga",
+        "liga": "Ligue 1",
         "jugadas": 54,
         "aciertos": 41,
         "pct": 75.9
       },
       {
-        "liga": "Ligue 1",
-        "jugadas": 54,
+        "liga": "Bundesliga",
+        "jugadas": 55,
         "aciertos": 41,
-        "pct": 75.9
+        "pct": 74.5
       }
     ],
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Serie A",
-        "partido": "Frosinone Calcio vs SS Lazio",
-        "tipo": "Alta",
-        "jugada": "Más de 2 (+2.5)",
-        "probabilidad": 88.0,
-        "xg_local": 3.0,
-        "xg_visita": 3.4,
-        "kickoff": "2026-12-18T17:30:00Z"
+        "liga": "Primeira Liga",
+        "partido": "FC Arouca vs Casa Pia AC",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata FC Arouca",
+        "probabilidad": 78.0,
+        "xg_local": 2.5,
+        "xg_visita": 0.0,
+        "kickoff": "2026-12-19T20:30:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
-        "liga": "Serie A",
-        "partido": "US Lecce vs FC Internazionale Milano",
+        "liga": "La Liga",
+        "partido": "FC Barcelona vs Real Sociedad de Fútbol",
         "tipo": "Alta",
         "jugada": "Más de 2 (+2.5)",
         "probabilidad": 88.0,
-        "xg_local": 2.5,
-        "xg_visita": 3.6,
-        "kickoff": "2026-12-18T19:45:00Z"
+        "xg_local": 4.4,
+        "xg_visita": 2.5,
+        "kickoff": "2026-12-19T20:00:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "Bundesliga",
-        "partido": "FC Bayern München vs SV Werder Bremen",
+        "liga": "Serie A",
+        "partido": "AC Milan vs Como 1907",
         "tipo": "Alta",
         "jugada": "Más de 2 (+2.5)",
         "probabilidad": 88.0,
-        "xg_local": 4.1,
-        "xg_visita": 1.7,
-        "kickoff": "2026-12-18T19:30:00Z"
+        "xg_local": 3.8,
+        "xg_visita": 2.9,
+        "kickoff": "2026-12-19T17:00:00Z"
       }
     ],
-    "prob_dos_fijos": 77.4,
-    "prob_trio": 68.1
+    "prob_dos_fijos": 68.6,
+    "prob_trio": 60.4
   },
   "auditoria": [
+    {
+      "fecha": "18/12/2026",
+      "liga": "Bundesliga",
+      "partido": "FC Bayern München vs SV Werder Bremen",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "18/12/2026",
+      "liga": "Serie A",
+      "partido": "US Lecce vs FC Internazionale Milano",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "1–5",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "18/12/2026",
+      "liga": "Serie A",
+      "partido": "Frosinone Calcio vs SS Lazio",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–6",
+      "resultado": "WIN"
+    },
     {
       "fecha": "14/12/2026",
       "liga": "Primeira Liga",
@@ -180,30 +204,6 @@ window.TYPHI_DATA = {
       "partido": "FC Porto vs CF Estrela da Amadora",
       "jugada": "Gana o empata FC Porto",
       "marcador": "3–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Moreirense FC vs FC Famalicão",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "2–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Vitória SC vs FC Alverca",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "13/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Casa Pia AC vs CD Nacional",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–1",
       "resultado": "WIN"
     }
   ]
