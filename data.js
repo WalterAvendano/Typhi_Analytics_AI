@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "21/12/2026 09:16",
+  "generado": "22/12/2026 09:39",
   "estadisticas": {
     "global": {
-      "jugadas": 394,
-      "aciertos": 324,
-      "pct": 82.2
+      "jugadas": 398,
+      "aciertos": 328,
+      "pct": 82.4
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 267,
-        "aciertos": 219,
-        "pct": 82.0
+        "jugadas": 271,
+        "aciertos": 223,
+        "pct": 82.3
       },
       "Baja": {
         "jugadas": 58,
@@ -32,21 +32,21 @@ window.TYPHI_DATA = {
     "por_liga": [
       {
         "liga": "La Liga",
-        "jugadas": 72,
-        "aciertos": 65,
-        "pct": 90.3
+        "jugadas": 73,
+        "aciertos": 66,
+        "pct": 90.4
       },
       {
         "liga": "Premier League",
-        "jugadas": 79,
-        "aciertos": 68,
-        "pct": 86.1
+        "jugadas": 80,
+        "aciertos": 69,
+        "pct": 86.2
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 49,
-        "aciertos": 41,
-        "pct": 83.7
+        "jugadas": 51,
+        "aciertos": 43,
+        "pct": 84.3
       },
       {
         "liga": "Serie A",
@@ -70,46 +70,67 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Primeira Liga",
-        "partido": "FC Famalicão vs FC Porto",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 88.0,
-        "xg_local": 1.9,
-        "xg_visita": 3.0,
-        "kickoff": "2026-12-21T20:45:00Z"
+        "partido": "Sporting Clube de Portugal vs GD Estoril Praia",
+        "tipo": "Fijo",
+        "jugada": "Gana Sporting Clube de Portugal",
+        "probabilidad": 86.5,
+        "xg_local": 4.2,
+        "xg_visita": 0.2,
+        "kickoff": "2026-12-22T20:45:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
-        "liga": "La Liga",
-        "partido": "Athletic Club vs Real Betis Balompié",
+        "liga": "Primeira Liga",
+        "partido": "Sporting Clube de Braga vs Académico de Viseu FC",
         "tipo": "Alta",
         "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 88.0,
+        "probabilidad": 85.5,
         "xg_local": 2.2,
-        "xg_visita": 2.6,
-        "kickoff": "2026-12-21T20:00:00Z"
-      },
-      {
-        "rol": "Trío de Oro · Pata 3",
-        "liga": "Premier League",
-        "partido": "Chelsea FC vs Aston Villa FC",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 88.0,
-        "xg_local": 2.4,
-        "xg_visita": 2.3,
-        "kickoff": "2026-12-21T20:00:00Z"
+        "xg_visita": 2.0,
+        "kickoff": "2026-12-22T18:45:00Z"
       }
     ],
-    "prob_dos_fijos": 77.4,
-    "prob_trio": 68.1
+    "prob_dos_fijos": 74.0,
+    "prob_trio": null
   },
   "auditoria": [
+    {
+      "fecha": "21/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "FC Famalicão vs FC Porto",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "3–4",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "21/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Rio Ave FC vs Sport Lisboa e Benfica",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "2–5",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "21/12/2026",
+      "liga": "Premier League",
+      "partido": "Chelsea FC vs Aston Villa FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "0–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "21/12/2026",
+      "liga": "La Liga",
+      "partido": "Athletic Club vs Real Betis Balompié",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "2–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "20/12/2026",
       "liga": "Bundesliga",
@@ -172,38 +193,6 @@ window.TYPHI_DATA = {
       "partido": "ACF Fiorentina vs Bologna FC 1909",
       "jugada": "Uno o más (+0.5)",
       "marcador": "1–3",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Serie A",
-      "partido": "Genoa CFC vs Udinese Calcio",
-      "jugada": "Menos de 4 (-3.5)",
-      "marcador": "0–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Serie A",
-      "partido": "Torino FC vs Cagliari Calcio",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Serie A",
-      "partido": "Atalanta BC vs SSC Napoli",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Premier League",
-      "partido": "Brighton & Hove Albion FC vs Ipswich Town FC",
-      "jugada": "Gana Brighton & Hove Albion FC",
-      "marcador": "4–0",
       "resultado": "WIN"
     }
   ]
