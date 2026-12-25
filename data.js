@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "22/12/2026 09:39",
+  "generado": "25/12/2026 19:13",
   "estadisticas": {
     "global": {
-      "jugadas": 398,
-      "aciertos": 328,
-      "pct": 82.4
+      "jugadas": 400,
+      "aciertos": 330,
+      "pct": 82.5
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 271,
-        "aciertos": 223,
-        "pct": 82.3
+        "jugadas": 272,
+        "aciertos": 224,
+        "pct": 82.4
       },
       "Baja": {
         "jugadas": 58,
@@ -24,9 +24,9 @@ window.TYPHI_DATA = {
         "pct": 80.8
       },
       "Fijo": {
-        "jugadas": 17,
-        "aciertos": 13,
-        "pct": 76.5
+        "jugadas": 18,
+        "aciertos": 14,
+        "pct": 77.8
       }
     },
     "por_liga": [
@@ -44,9 +44,9 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 51,
-        "aciertos": 43,
-        "pct": 84.3
+        "jugadas": 53,
+        "aciertos": 45,
+        "pct": 84.9
       },
       {
         "liga": "Serie A",
@@ -70,35 +70,62 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-26",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "Sporting Clube de Portugal vs GD Estoril Praia",
-        "tipo": "Fijo",
-        "jugada": "Gana Sporting Clube de Portugal",
-        "probabilidad": 86.5,
-        "xg_local": 4.2,
-        "xg_visita": 0.2,
-        "kickoff": "2026-12-22T20:45:00Z"
+        "liga": "Premier League",
+        "partido": "Aston Villa FC vs Leeds United FC",
+        "tipo": "Alta",
+        "jugada": "Más de 1 (+1.5)",
+        "probabilidad": 87.5,
+        "xg_local": 2.1,
+        "xg_visita": 2.5,
+        "kickoff": "2026-12-26T12:30:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
-        "liga": "Primeira Liga",
-        "partido": "Sporting Clube de Braga vs Académico de Viseu FC",
+        "liga": "Premier League",
+        "partido": "Hull City AFC vs Liverpool FC",
         "tipo": "Alta",
         "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 85.5,
+        "probabilidad": 87.5,
         "xg_local": 2.2,
-        "xg_visita": 2.0,
-        "kickoff": "2026-12-22T18:45:00Z"
+        "xg_visita": 2.4,
+        "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "Premier League",
+        "partido": "Tottenham Hotspur FC vs AFC Bournemouth",
+        "tipo": "Alta",
+        "jugada": "Uno o más (+0.5)",
+        "probabilidad": 87.0,
+        "xg_local": 2.3,
+        "xg_visita": 1.2,
+        "kickoff": "2026-12-26T15:00:00Z"
       }
     ],
-    "prob_dos_fijos": 74.0,
-    "prob_trio": null
+    "prob_dos_fijos": 76.6,
+    "prob_trio": 66.6
   },
   "auditoria": [
+    {
+      "fecha": "22/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sporting Clube de Braga vs Académico de Viseu FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "3–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "22/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sporting Clube de Portugal vs GD Estoril Praia",
+      "jugada": "Gana Sporting Clube de Portugal",
+      "marcador": "3–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "21/12/2026",
       "liga": "Primeira Liga",
@@ -177,22 +204,6 @@ window.TYPHI_DATA = {
       "partido": "CF Estrela da Amadora vs CS Marítimo",
       "jugada": "Uno o más (+0.5)",
       "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Serie A",
-      "partido": "Venezia FC vs AC Monza",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Serie A",
-      "partido": "ACF Fiorentina vs Bologna FC 1909",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "1–3",
       "resultado": "WIN"
     }
   ]
