@@ -1,22 +1,22 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "25/12/2026 19:13",
+  "generado": "27/12/2026 00:34",
   "estadisticas": {
     "global": {
-      "jugadas": 400,
-      "aciertos": 330,
-      "pct": 82.5
+      "jugadas": 407,
+      "aciertos": 336,
+      "pct": 82.6
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 272,
-        "aciertos": 224,
-        "pct": 82.4
+        "jugadas": 277,
+        "aciertos": 228,
+        "pct": 82.3
       },
       "Baja": {
-        "jugadas": 58,
-        "aciertos": 50,
-        "pct": 86.2
+        "jugadas": 60,
+        "aciertos": 52,
+        "pct": 86.7
       },
       "Doble oportunidad": {
         "jugadas": 52,
@@ -38,8 +38,8 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 80,
-        "aciertos": 69,
+        "jugadas": 87,
+        "aciertos": 75,
         "pct": 86.2
       },
       {
@@ -70,46 +70,102 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Premier League",
-        "partido": "Aston Villa FC vs Leeds United FC",
+        "partido": "Crystal Palace FC vs Arsenal FC",
         "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 87.5,
-        "xg_local": 2.1,
-        "xg_visita": 2.5,
-        "kickoff": "2026-12-26T12:30:00Z"
+        "jugada": "Uno o más (+0.5)",
+        "probabilidad": 88.0,
+        "xg_local": 0.7,
+        "xg_visita": 3.3,
+        "kickoff": "2026-12-27T19:00:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
-        "liga": "Premier League",
-        "partido": "Hull City AFC vs Liverpool FC",
+        "liga": "Primeira Liga",
+        "partido": "CD Santa Clara vs CF Estrela da Amadora",
         "tipo": "Alta",
         "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 87.5,
-        "xg_local": 2.2,
-        "xg_visita": 2.4,
-        "kickoff": "2026-12-26T17:30:00Z"
+        "probabilidad": 88.0,
+        "xg_local": 3.6,
+        "xg_visita": 1.4,
+        "kickoff": "2026-12-27T15:30:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
         "liga": "Premier League",
-        "partido": "Tottenham Hotspur FC vs AFC Bournemouth",
+        "partido": "Manchester United FC vs Nottingham Forest FC",
         "tipo": "Alta",
         "jugada": "Uno o más (+0.5)",
-        "probabilidad": 87.0,
-        "xg_local": 2.3,
-        "xg_visita": 1.2,
-        "kickoff": "2026-12-26T15:00:00Z"
+        "probabilidad": 88.0,
+        "xg_local": 1.1,
+        "xg_visita": 2.6,
+        "kickoff": "2026-12-27T16:30:00Z"
       }
     ],
-    "prob_dos_fijos": 76.6,
-    "prob_trio": 66.6
+    "prob_dos_fijos": 77.4,
+    "prob_trio": 68.1
   },
   "auditoria": [
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Ipswich Town FC vs Brentford FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "0–0",
+      "resultado": "LOSS"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Newcastle United FC vs Manchester City FC",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "1–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Hull City AFC vs Liverpool FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Aston Villa FC vs Leeds United FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "2–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Everton FC vs Sunderland AFC",
+      "jugada": "Menos de 4 (-3.5)",
+      "marcador": "0–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Fulham FC vs Brighton & Hove Albion FC",
+      "jugada": "Menos de 5 (-4.5)",
+      "marcador": "0–4",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "26/12/2026",
+      "liga": "Premier League",
+      "partido": "Tottenham Hotspur FC vs AFC Bournemouth",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–0",
+      "resultado": "WIN"
+    },
     {
       "fecha": "22/12/2026",
       "liga": "Primeira Liga",
@@ -148,62 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Chelsea FC vs Aston Villa FC",
       "jugada": "Más de 1 (+1.5)",
       "marcador": "0–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "21/12/2026",
-      "liga": "La Liga",
-      "partido": "Athletic Club vs Real Betis Balompié",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Bundesliga",
-      "partido": "SC Freiburg vs VfB Stuttgart",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Bundesliga",
-      "partido": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "1–5",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Bundesliga",
-      "partido": "FC Schalke 04 vs Borussia Mönchengladbach",
-      "jugada": "Menos de 5 (-4.5)",
-      "marcador": "2–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "CD Santa Clara vs Vitória SC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "CD Nacional vs Moreirense FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "20/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "CF Estrela da Amadora vs CS Marítimo",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "1–1",
       "resultado": "WIN"
     }
   ]
