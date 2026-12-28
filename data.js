@@ -1,17 +1,17 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "27/12/2026 00:34",
+  "generado": "28/12/2026 09:03",
   "estadisticas": {
     "global": {
-      "jugadas": 407,
-      "aciertos": 336,
-      "pct": 82.6
+      "jugadas": 411,
+      "aciertos": 340,
+      "pct": 82.7
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 277,
-        "aciertos": 228,
-        "pct": 82.3
+        "jugadas": 281,
+        "aciertos": 232,
+        "pct": 82.6
       },
       "Baja": {
         "jugadas": 60,
@@ -38,15 +38,15 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 87,
-        "aciertos": 75,
-        "pct": 86.2
+        "jugadas": 90,
+        "aciertos": 78,
+        "pct": 86.7
       },
       {
         "liga": "Primeira Liga",
-        "jugadas": 53,
-        "aciertos": 45,
-        "pct": 84.9
+        "jugadas": 54,
+        "aciertos": 46,
+        "pct": 85.2
       },
       {
         "liga": "Serie A",
@@ -70,46 +70,78 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Premier League",
-        "partido": "Crystal Palace FC vs Arsenal FC",
-        "tipo": "Alta",
-        "jugada": "Uno o más (+0.5)",
-        "probabilidad": 88.0,
-        "xg_local": 0.7,
-        "xg_visita": 3.3,
-        "kickoff": "2026-12-27T19:00:00Z"
+        "liga": "Primeira Liga",
+        "partido": "CS Marítimo vs Sporting Clube de Braga",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata Sporting Clube de Braga",
+        "probabilidad": 80.0,
+        "xg_local": 0.5,
+        "xg_visita": 3.5,
+        "kickoff": "2026-12-28T18:00:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
         "liga": "Primeira Liga",
-        "partido": "CD Santa Clara vs CF Estrela da Amadora",
-        "tipo": "Alta",
-        "jugada": "Más de 1 (+1.5)",
-        "probabilidad": 88.0,
-        "xg_local": 3.6,
-        "xg_visita": 1.4,
-        "kickoff": "2026-12-27T15:30:00Z"
+        "partido": "FC Porto vs CD Nacional",
+        "tipo": "Doble oportunidad",
+        "jugada": "Gana o empata FC Porto",
+        "probabilidad": 79.2,
+        "xg_local": 3.7,
+        "xg_visita": 0.9,
+        "kickoff": "2026-12-28T20:45:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "Premier League",
-        "partido": "Manchester United FC vs Nottingham Forest FC",
+        "liga": "Primeira Liga",
+        "partido": "Gil Vicente FC vs FC Arouca",
         "tipo": "Alta",
-        "jugada": "Uno o más (+0.5)",
-        "probabilidad": 88.0,
-        "xg_local": 1.1,
-        "xg_visita": 2.6,
-        "kickoff": "2026-12-27T16:30:00Z"
+        "jugada": "Más de 1 (+1.5)",
+        "probabilidad": 85.5,
+        "xg_local": 2.2,
+        "xg_visita": 2.0,
+        "kickoff": "2026-12-28T18:45:00Z"
       }
     ],
-    "prob_dos_fijos": 77.4,
-    "prob_trio": 68.1
+    "prob_dos_fijos": 63.4,
+    "prob_trio": 54.2
   },
   "auditoria": [
+    {
+      "fecha": "27/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "CD Santa Clara vs CF Estrela da Amadora",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "4–0",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "27/12/2026",
+      "liga": "Premier League",
+      "partido": "Coventry City FC vs Chelsea FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "1–3",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "27/12/2026",
+      "liga": "Premier League",
+      "partido": "Crystal Palace FC vs Arsenal FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "27/12/2026",
+      "liga": "Premier League",
+      "partido": "Manchester United FC vs Nottingham Forest FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–0",
+      "resultado": "WIN"
+    },
     {
       "fecha": "26/12/2026",
       "liga": "Premier League",
@@ -172,38 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Sporting Clube de Braga vs Académico de Viseu FC",
       "jugada": "Más de 1 (+1.5)",
       "marcador": "3–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "22/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Sporting Clube de Portugal vs GD Estoril Praia",
-      "jugada": "Gana Sporting Clube de Portugal",
-      "marcador": "3–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "21/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "FC Famalicão vs FC Porto",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "3–4",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "21/12/2026",
-      "liga": "Primeira Liga",
-      "partido": "Rio Ave FC vs Sport Lisboa e Benfica",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "2–5",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "21/12/2026",
-      "liga": "Premier League",
-      "partido": "Chelsea FC vs Aston Villa FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "0–2",
       "resultado": "WIN"
     }
   ]
