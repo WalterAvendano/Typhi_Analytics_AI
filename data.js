@@ -1,16 +1,16 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "29/12/2026 09:29",
+  "generado": "30/12/2026 10:09",
   "estadisticas": {
     "global": {
-      "jugadas": 414,
-      "aciertos": 343,
-      "pct": 82.9
+      "jugadas": 419,
+      "aciertos": 347,
+      "pct": 82.8
     },
     "por_tipo": {
       "Alta": {
-        "jugadas": 282,
-        "aciertos": 233,
+        "jugadas": 287,
+        "aciertos": 237,
         "pct": 82.6
       },
       "Baja": {
@@ -37,15 +37,15 @@ window.TYPHI_DATA = {
         "pct": 90.4
       },
       {
-        "liga": "Premier League",
-        "jugadas": 90,
-        "aciertos": 78,
-        "pct": 86.7
+        "liga": "Primeira Liga",
+        "jugadas": 59,
+        "aciertos": 51,
+        "pct": 86.4
       },
       {
-        "liga": "Primeira Liga",
-        "jugadas": 57,
-        "aciertos": 49,
+        "liga": "Premier League",
+        "jugadas": 93,
+        "aciertos": 80,
         "pct": 86.0
       },
       {
@@ -70,46 +70,86 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
-        "liga": "Primeira Liga",
-        "partido": "Sport Lisboa e Benfica vs Sporting Clube de Portugal",
+        "liga": "Premier League",
+        "partido": "Newcastle United FC vs Nottingham Forest FC",
         "tipo": "Alta",
-        "jugada": "Más de 2 (+2.5)",
+        "jugada": "Uno o más (+0.5)",
         "probabilidad": 88.0,
-        "xg_local": 3.3,
-        "xg_visita": 2.6,
-        "kickoff": "2026-12-29T20:45:00Z"
+        "xg_local": 2.6,
+        "xg_visita": 1.4,
+        "kickoff": "2026-12-30T19:30:00Z"
       },
       {
         "rol": "Los 2 Más Fijos · #2",
         "liga": "Premier League",
-        "partido": "Everton FC vs Manchester City FC",
+        "partido": "Aston Villa FC vs Liverpool FC",
         "tipo": "Alta",
         "jugada": "Más de 1 (+1.5)",
         "probabilidad": 88.0,
-        "xg_local": 1.9,
-        "xg_visita": 2.9,
-        "kickoff": "2026-12-29T20:15:00Z"
+        "xg_local": 2.3,
+        "xg_visita": 2.5,
+        "kickoff": "2026-12-30T20:15:00Z"
       },
       {
         "rol": "Trío de Oro · Pata 3",
-        "liga": "Primeira Liga",
-        "partido": "Casa Pia AC vs FC Famalicão",
+        "liga": "Premier League",
+        "partido": "Coventry City FC vs Brentford FC",
         "tipo": "Alta",
         "jugada": "Uno o más (+0.5)",
         "probabilidad": 88.0,
-        "xg_local": 1.3,
-        "xg_visita": 2.5,
-        "kickoff": "2026-12-29T18:45:00Z"
+        "xg_local": 0.7,
+        "xg_visita": 3.0,
+        "kickoff": "2026-12-30T19:30:00Z"
       }
     ],
     "prob_dos_fijos": 77.4,
     "prob_trio": 68.1
   },
   "auditoria": [
+    {
+      "fecha": "29/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Sport Lisboa e Benfica vs Sporting Clube de Portugal",
+      "jugada": "Más de 2 (+2.5)",
+      "marcador": "3–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "29/12/2026",
+      "liga": "Primeira Liga",
+      "partido": "Casa Pia AC vs FC Famalicão",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "2–2",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "29/12/2026",
+      "liga": "Premier League",
+      "partido": "Tottenham Hotspur FC vs Brighton & Hove Albion FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "1–1",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "29/12/2026",
+      "liga": "Premier League",
+      "partido": "Hull City AFC vs Leeds United FC",
+      "jugada": "Uno o más (+0.5)",
+      "marcador": "0–5",
+      "resultado": "WIN"
+    },
+    {
+      "fecha": "29/12/2026",
+      "liga": "Premier League",
+      "partido": "Everton FC vs Manchester City FC",
+      "jugada": "Más de 1 (+1.5)",
+      "marcador": "0–0",
+      "resultado": "LOSS"
+    },
     {
       "fecha": "28/12/2026",
       "liga": "Primeira Liga",
@@ -164,46 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Manchester United FC vs Nottingham Forest FC",
       "jugada": "Uno o más (+0.5)",
       "marcador": "2–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "26/12/2026",
-      "liga": "Premier League",
-      "partido": "Ipswich Town FC vs Brentford FC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–0",
-      "resultado": "LOSS"
-    },
-    {
-      "fecha": "26/12/2026",
-      "liga": "Premier League",
-      "partido": "Newcastle United FC vs Manchester City FC",
-      "jugada": "Más de 2 (+2.5)",
-      "marcador": "1–2",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "26/12/2026",
-      "liga": "Premier League",
-      "partido": "Hull City AFC vs Liverpool FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "26/12/2026",
-      "liga": "Premier League",
-      "partido": "Aston Villa FC vs Leeds United FC",
-      "jugada": "Más de 1 (+1.5)",
-      "marcador": "2–0",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "26/12/2026",
-      "liga": "Premier League",
-      "partido": "Everton FC vs Sunderland AFC",
-      "jugada": "Menos de 4 (-3.5)",
-      "marcador": "0–2",
       "resultado": "WIN"
     }
   ]
