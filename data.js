@@ -1,11 +1,11 @@
 // Archivo generado automaticamente por exportar_landing.py. No editar a mano.
 window.TYPHI_DATA = {
-  "generado": "01/01/2027 11:25",
+  "generado": "02/01/2027 08:08",
   "estadisticas": {
     "global": {
-      "jugadas": 427,
-      "aciertos": 355,
-      "pct": 83.1
+      "jugadas": 428,
+      "aciertos": 356,
+      "pct": 83.2
     },
     "por_tipo": {
       "Alta": {
@@ -19,9 +19,9 @@ window.TYPHI_DATA = {
         "pct": 87.1
       },
       "Doble oportunidad": {
-        "jugadas": 54,
-        "aciertos": 44,
-        "pct": 81.5
+        "jugadas": 55,
+        "aciertos": 45,
+        "pct": 81.8
       },
       "Fijo": {
         "jugadas": 18,
@@ -38,9 +38,9 @@ window.TYPHI_DATA = {
       },
       {
         "liga": "Premier League",
-        "jugadas": 100,
-        "aciertos": 87,
-        "pct": 87.0
+        "jugadas": 101,
+        "aciertos": 88,
+        "pct": 87.1
       },
       {
         "liga": "Primeira Liga",
@@ -70,24 +70,54 @@ window.TYPHI_DATA = {
     "desde": "28/10/2026"
   },
   "proxima": {
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "jugadas": [
       {
         "rol": "Los 2 Más Fijos · #1",
         "liga": "Premier League",
-        "partido": "Leeds United FC vs Everton FC",
-        "tipo": "Doble oportunidad",
-        "jugada": "Gana o empata Leeds United FC",
-        "probabilidad": 80.0,
-        "xg_local": 3.6,
+        "partido": "Liverpool FC vs Coventry City FC",
+        "tipo": "Fijo",
+        "jugada": "Gana Liverpool FC",
+        "probabilidad": 88.0,
+        "xg_local": 4.2,
+        "xg_visita": -0.3,
+        "kickoff": "2027-01-02T15:00:00Z"
+      },
+      {
+        "rol": "Los 2 Más Fijos · #2",
+        "liga": "Premier League",
+        "partido": "Arsenal FC vs Ipswich Town FC",
+        "tipo": "Fijo",
+        "jugada": "Gana Arsenal FC",
+        "probabilidad": 86.5,
+        "xg_local": 4.0,
+        "xg_visita": 0.0,
+        "kickoff": "2027-01-02T15:00:00Z"
+      },
+      {
+        "rol": "Trío de Oro · Pata 3",
+        "liga": "Premier League",
+        "partido": "Brighton & Hove Albion FC vs Manchester United FC",
+        "tipo": "Fijo",
+        "jugada": "Gana Brighton & Hove Albion FC",
+        "probabilidad": 85.3,
+        "xg_local": 4.2,
         "xg_visita": 0.6,
-        "kickoff": "2027-01-01T20:00:00Z"
+        "kickoff": "2027-01-02T12:30:00Z"
       }
     ],
-    "prob_dos_fijos": null,
-    "prob_trio": null
+    "prob_dos_fijos": 76.1,
+    "prob_trio": 64.9
   },
   "auditoria": [
+    {
+      "fecha": "01/01/2027",
+      "liga": "Premier League",
+      "partido": "Leeds United FC vs Everton FC",
+      "jugada": "Gana o empata Leeds United FC",
+      "marcador": "3–1",
+      "resultado": "WIN"
+    },
     {
       "fecha": "30/12/2026",
       "liga": "Primeira Liga",
@@ -174,14 +204,6 @@ window.TYPHI_DATA = {
       "partido": "Tottenham Hotspur FC vs Brighton & Hove Albion FC",
       "jugada": "Uno o más (+0.5)",
       "marcador": "1–1",
-      "resultado": "WIN"
-    },
-    {
-      "fecha": "29/12/2026",
-      "liga": "Premier League",
-      "partido": "Hull City AFC vs Leeds United FC",
-      "jugada": "Uno o más (+0.5)",
-      "marcador": "0–5",
       "resultado": "WIN"
     }
   ]
